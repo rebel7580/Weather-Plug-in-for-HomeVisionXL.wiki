@@ -22,338 +22,276 @@ Table 2 - Current Weather Control Variables
 <div align="center">
  <table border="3" cellpadding="2" cellspacing="0">
   <tbody>
-
     <tr>
       <th>Control Variable*</th>
       <th>Description</th>
       <th>Example</th>
     </tr>
-
     <tr>
       <td>Station</td>
       <td>Station ID of reporting station</td>
       <td>KMLB</td>
     </tr>
-
     <tr>
       <td>SStation<sup>1</sup></td>
       <td>Search Station ID</td>
       <td>KMLB</td>
     </tr>
-
     <tr>
       <td>ZipCode<sup>1,5</sup></td>
       <td>Search Zip code</td>
       <td>32901</td>
     </tr>
-
     <tr>
       <td>Location</td>
       <td>Location of reporting station</td>
       <td>Melbourne International Airport, FL</td>
     </tr>
-
     <tr>
       <td>Country<sup>1</sup></td>
       <td>Country of reporting station</td>
       <td>USA</td>
     </tr>
-
     <tr>
       <td>CityCode<sup>2</sup></td>
       <td>Search City code</td>
       <td>132681</td>
     </tr>
-
     <tr>
       <td>Lat<sup>1</sup></td>
       <td>Search Latitude</td>
       <td>40</td>
     </tr>
-
     <tr>
       <td>Long<sup>1</sup></td>
       <td>Search Longitude</td>
       <td>-75</td>
     </tr>
-
     <tr>
       <td>ObservationTime</td>
       <td>Time of latest observation</td>
       <td>Last Updated on Aug 3, 1:53 PM<sup>7</sup></td>
     </tr>
-
     <tr>
       <td>ObservationTimerfc822</td>
       <td>Latest observation in ARPA format </td>
       <td>Thu, 3 Aug 2008 13:53:00 -0400 EDT</td>
     </tr>
-
     <tr>
       <td>Weather</td>
       <td>Current conditions</td>
       <td>Light Rain</td>
     </tr>
-
     <tr>
       <td>Temp</td>
       <td>Temperature string in F &amp; C</td>
       <td>77 F (25 C)</td>
     </tr>
-
     <tr>
       <td>TempF</td>
       <td>Temperature in degrees F</td>
       <td>77</td>
     </tr>
-
     <tr>
       <td>TempC</td>
       <td>Temperature in degrees C</td>
       <td>25</td>
     </tr>
-
     <tr>
       <td>Humidity</td>
       <td>Relative humidity</td>
       <td>90</td>
     </tr>
-
     <tr>
       <td>Wind</td>
       <td>Wind condition string</td>
       <td>From the South at 10 MPH Gusting to 23 MPH</td>
     </tr>
-
     <tr>
       <td>WindDir</td>
       <td>Wind direction string</td>
       <td>South</td>
     </tr>
-
     <tr>
       <td>WindDegrees</td>
       <td>Wind direction degrees</td>
       <td>180</td>
     </tr>
-
     <tr>
       <td>WindMPH</td>
       <td>Wind speed in MPH</td>
       <td>10</td>
     </tr>
-
      <tr>
       <td>WindKPH</td>
       <td>Wind speed in KPH</td>
       <td>6</td>
     </tr>
-
     <tr>
       <td>WindKTS</td>
       <td>Wind speed in Knots</td>
       <td>16</td>
     </tr>
-
-    <tr>
-      <td>WindBft</td>
-      <td>Wind speed in Beaufort scale</td>
-      <td>3</td>
-    </tr>
-
-   <tr>
-      <td>WindGustMPH</td>
+<tr><td>WindBft</td><td>Wind speed in Beaufort scale</td><td>3</td></tr>
+<tr><td>WindGustMPH</td>
       <td>Wind gusts in MPH</td>
       <td>23</td>
     </tr>
-
    <tr>
       <td>WindGustKPH</td>
       <td>Wind gusts in KPH</td>
       <td>37</td>
     </tr>
-
    <tr>
       <td>WindGustKTS</td>
       <td>Wind gusts in Knots</td>
       <td>20</td>
     </tr>
-
     <tr>
       <td>Pressure</td>
       <td>Barometric pressure string</td>
       <td>29.92" (or: 1013 mb, 760.0 mm)</td>
     </tr>
-
     <tr>
       <td>PressureIn</td>
       <td>Pressure in inches</td>
       <td>29.92</td>
     </tr>
-
     <tr>
       <td>PressureMb</td>
       <td>Pressure in Millibars</td>
       <td>1013</td>
     </tr>
-
     <tr>
       <td>PressureMm</td>
       <td>Pressure in Millimeters</td>
       <td>760.0</td>
     </tr>
-
     <tr>
       <td>PressureRate<sup>2</sup></td>
       <td>Barometric pressure change string</td>
       <td>-</td>
     </tr>
-
     <tr>
       <td>PressureRateIn<sup>2</sup></td>
       <td>Pressure change in inches</td>
       <td>-</td>
     </tr>
-
     <tr>
       <td>PressureRateMb<sup>2</sup></td>
       <td>Pressure change in Millibars</td>
       <td>-</td>
     </tr>
-
     <tr>
       <td>PressureRateMm<sup>2</sup></td>
       <td>Pressure change in Millimeters</td>
       <td>-</td>
     </tr>
-
     <tr>
-
       <td>Dewpoint</td>
       <td>Dew point string in F &amp; C</td>
       <td>40F (4 C)</td>
     </tr>
-
     <tr>
       <td>DewpointF</td>
       <td>Dew point temperature in F</td>
       <td>40</td>
     </tr>
-
     <tr>
       <td>DewpointC</td>
       <td>Dew point temperature in C</td>
       <td>4</td>
     </tr>
-
     <tr>
       <td>HeatIndex<sup>3</sup></td>
       <td>Heat index string in F &amp; C</td>
       <td>75F (24 C)</td>
     </tr>
-
     <tr>
       <td>HeatIndexF<sup>3</sup></td>
       <td>Heat index temperature in F</td>
       <td>75</td>
     </tr>
-
     <tr>
       <td>HeatIndexC<sup>3</sup></td>
       <td>Heat index temperature in C</td>
       <td>24</td>
     </tr>
-
     <tr>
       <td>Windchill<sup>3</sup></td>
       <td>Wind chill string in F &amp; C</td>
       <td>36F (2 C)</td>
     </tr>
-
     <tr>
       <td>WindchillF<sup>3</sup></td>
       <td>Wind chill temperature in F</td>
       <td>36</td>
     </tr>
-
     <tr>
       <td>WindchillC<sup>3</sup></td>
       <td>Wind chill temperature in C</td>
       <td>2</td>
     </tr>
-
     <tr>
       <td>FeelsLike<sup>4,6</sup></td>
       <td>"Feels like" temp in current units</td>
       <td>75</td>
     </tr>
-
     <tr>
       <td>Uvi<sup>4</sup></td>
       <td>UV index</td>
       <td>3.5</td>
     </tr>
-
     <tr>
       <td>VisibilityMi</td>
       <td>Visibility in miles</td>
       <td>10</td>
     </tr>
-
     <tr>
       <td>VisibilityKm</td>
       <td>Visibility in <u>meters</u></td>
       <td>16100</td>
     </tr>
-
     <tr>
       <td>Clouds<sup>4</sup></td>
       <td>Cloud Cover in percent</td>
       <td>50</td>
     </tr>
-
     <tr>
       <td>WeatherIcon</td>
       <td>File name of current weather icon</td>
       <td>ra.png (NWS), 01d.png (OpenWeather)</td>
     </tr>
-
     <tr>
       <td>SunRise<sup>4</sup></td>
       <td>Today's Sunrise</td>
       <td>07:58:01 AM<sup>7</sup></td>
     </tr>
-
     <tr>
       <td>SunSet<sup>4</sup></td>
       <td>Today's Sunset</td>
       <td>06:18:10 PM<sup>7</sup></td>
     </tr>
-
     <tr>
       <td>IconBase</td>
       <td>Web link to icon database</td>
       <td>https://openweathermap.org/img/wn</td>
     </tr>
-
     <tr>
       <td>FetchTime</td>
       <td>Time of last connection attempt</td>
       <td>Mar 08, 09:18:00 PM<sup>7</sup></td>
     </tr>
-
     <tr>
       <td>FetchStatus</td>
       <td>Status of last connection</td>
       <td>Succeeded or Failed</td>
     </tr>
-
     <tr>
       <td>SearchType<sup>1</sup></td>
       <td>station selection type</td>
       <td>H (for HV User Location)</td>
     </tr>
-
   </tbody>
 </table>
 </div>
@@ -394,236 +332,196 @@ Table 3 - Forecast Control Variables
 <div align="center">
  <table border="3" cellpadding="2" cellspacing="0">
   <tbody>
-
     <tr>
       <th>Control&nbsp;Variable*</th>
       <th>Description</th>
       <th>Example</th>
     </tr>
-
     <tr>
       <td>FcCity<sup>1</sup></td>
       <td>City of reporting station</td>
       <td>Melbourne</td>
     </tr>
-
     <tr>
       <td>FcState<sup>1</sup></td>
       <td>State of reporting station</td>
       <td>FL</td>
     </tr>
-
     <tr>
       <td>FcZip<sup>2</sup></td>
       <td>Search Zip code</td>
       <td>32901&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ZC</td>
     </tr>
-
     <tr>
       <td>FcCountry<sup>1</sup></td>
       <td>Country of reporting station</td>
       <td>US</td>
     </tr>
-
     <tr>
       <td>FcLoc<sup>1,3</sup></td>
       <td>Location of reporting station</td>
       <td>Melbourne, FL 32901</td>
     </tr>
-
     <tr>
       <td>FcLat<sup>2</sup></td>
       <td>Search Latitude</td>
       <td>40</td>
     </tr>
-
     <tr>
       <td>FcLong<sup>2</sup></td>
       <td>Search Longitude</td>
       <td>-75</td>
     </tr>
-
     <tr>
       <td>FcDay<i>m</i>, FcDayn<i>m</i></td>
       <td>Forecast day, night for day <i>m</i> (<i>m</i> = 1-7)</td>
       <td>Monday, Monday Night</td>
     </tr>
-
     <tr>
       <td>FcSc<i>m</i>, FcScn<i>m</i><sup>5</sup></td>
       <td>Short forecast for day, night <i>m</i></td>
       <td>Mostly Cloudy (NWS), 803 (OpenWeather)</td>
     </tr>
-
     <tr>
       <td>FcLc<i>m</i>, FcLcn<i>m</i><sup>5</sup></td>
       <td>Long forecast for day, night <i>m</i></td>
       <td>Mostly cloudy</td>
     </tr>
-
     <tr>
       <td>FcHi<i>m</i><sup>6</sup></td>
       <td>High temperature for day <i>m</i></td>
       <td>75</td>
     </tr>
-
     <tr>
       <td>FcLo<i>m</i><sup>6</sup></td>
       <td>Low temperature for day <i>m</i></td>
       <td>50</td>
     </tr>
-
     <tr>
       <td>FcTempMorn<i>m</i><sup>6,7</sup></td>
       <td>Morning temperature for day <i>m</i></td>
       <td>60</td>
     </tr>
-    
     <tr>
       <td>FcTempDay<i>m</i><sup>6,7</sup></td>
       <td>Daytime temperature for day <i>m</i></td>
       <td>72</td>
     </tr>
-    
     <tr>
       <td>FcTempEve<i>m</i><sup>6,7</sup></td>
       <td>Evening temperature for day <i>m</i></td>
       <td>65</td>
-    </tr>
-    
+    </tr>   
     <tr>
       <td>FcTempNite<i>m</i><sup>6,7</sup></td>
       <td>Nighttime temperature for day <i>m</i></td>
       <td>50</td>
     </tr>
-
     <tr>
       <td>FcFLHi<i>m</i><sup>6,7,8</sup></td>
       <td>High Feels Like temperature for day <i>m</i></td>
       <td>75</td>
     </tr>
-
     <tr>
       <td>FcFLLo<i>m</i><sup>6,7,8</sup></td>
       <td>Low Feels Like temperature for day <i>m</i></td>
       <td>50</td>
     </tr>
-
     <tr>
       <td>FcFLMorn<i>m</i><sup>6,7</sup></td>
       <td>Morning Feels Like temperature for day <i>m</i></td>
       <td>60</td>
-    </tr>
-    
+    </tr>  
     <tr>
       <td>FcFLDay<i>m</i><sup>6,7</sup></td>
       <td>Daytime Feels Like temperature for day <i>m</i></td>
       <td>70</td>
-    </tr>
-    
+    </tr>   
     <tr>
       <td>FcFLEve<i>m</i><sup>6,7</sup></td>
       <td>Evening Feels Like temperature for day <i>m</i></td>
       <td>65</td>
-    </tr>
-    
+    </tr>  
     <tr>
       <td>FcFLNight<i>m</i><sup>6,7</sup></td>
       <td>Nighttime Feels Like temperature for day <i>m</i></td>
       <td>50</td>
     </tr>
-
     <tr>
       <td>FcPop<i>m</i>, FcPopn<i>m</i></td>
       <td>Probability of precip. for day, night <i>m</i></td>
       <td>10</td>
     </tr>
-
     <tr>
       <td>FcUvi<i>m</i><sup>7</sup></td>
       <td>UV index</td>
       <td>3.5</td>
     </tr>
-
     <tr>
       <td>FcClouds<i>m</i><sup>7</sup></td>
       <td>Cloud Cover in percent</td>
       <td>23</td>
     </tr>
-
     <tr>
       <td>FcSunRise<i>m</i><sup>7</sup></td>
       <td>Sunrise for day <i>m</i></td>
       <td>07:58:45 AM<sup>9</sup></td>
     </tr>
-
     <tr>
       <td>FcSunSet<i>m</i><sup>7</sup></td>
       <td>Sunset for day <i>m</i></td>
       <td>06:18:01 PM<sup>9</sup></td>
     </tr>
-
-
     <tr>
       <td>FcMoonRise<i>m</i><sup>7</sup></td>
       <td>Moon rise for day <i>m</i></td>
       <td>07:58:45 AM<sup>9</sup></td>
     </tr>
-
     <tr>
       <td>FcMoonSet<i>m</i><sup>7</sup></td>
       <td>Moon set for day <i>m</i></td>
       <td>06:18:01 PM<sup>9</sup></td>
     </tr>
-
     <tr>
       <td>FcMoonPhase<i>m</i><sup>7</sup></td>
       <td>Moon Phase for day <i>m</i></td>
       <td>Waxing Gibbous</td>
     </tr>
-
     <tr>
       <td>FcImg<i>m</i>, FcImgn<i>m</i></td>
       <td>Forecast icon for day, night <i>m</i></td>
       <td>01d.png</td>
     </tr>
-
     <tr>
       <td>FcTime</td>
       <td>Time of latest observation</td>
       <td>Mon, 10 May 2010 19:00:00 EST<sup>9</sup></td>
     </tr>
-
     <tr>
       <td>FcFetch<sup>4</sup></td>
       <td>Time of last connection attempt</td>
       <td>Mon, 10 May 2010 19:05:00 EST<sup>9</sup></td>
     </tr>
-
     <tr>
       <td>FcFetchStatus<sup>4</sup></td>
       <td>Status of last connection</td>
       <td>Succeeded or Failed</td>
     </tr>
-
     <tr>
       <td>FcIconBase<sup>4</sup></td>
       <td>Current web link to icons</td>
       <td>http://forecast.weather.gov/images/wtf/</td>
     </tr>
-
     <tr>
       <td>FcSStation<sup>2</sup></td>
       <td>Search Station ID</td>
       <td>KBLM</td>
     </tr>
-
     <tr>
       <td>FcSearchType<sup>2</sup></td>
       <td>Station selection type</td>
       <td>Z (for ZipCode)</td>
     </tr>
-
   </tbody>
  </table>
 </div>
@@ -693,7 +591,8 @@ select the variable(s) and click on the corresponding arrow.
 
 </ul>
 <br>
-<center><img alt="Control Variable Selection" src="ctlvarcur.gif"></center>
+<center><img alt="Control Variable Selection" src="ctlvarcur.gif"></center>'
+![](https://github.com/rebel7580/img/blob/master/ctlvarcur.gif)
 <br>
 <p>
 If only the current weather or only the forecast weather is being used,
