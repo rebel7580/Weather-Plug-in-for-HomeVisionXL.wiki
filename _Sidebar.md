@@ -6,3 +6,6 @@
 
 
 * [Change Log](https://github.com/rebel7580/Weather-Plug-in-For-HomeVisionXL/wiki/Change-Log)
+ 
+* [Disclaimer](https://github.com/rebel7580/Weather-Plug-in-For-HomeVisionXL/wiki/Disclaimer)
+
