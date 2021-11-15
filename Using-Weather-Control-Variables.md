@@ -591,8 +591,7 @@ select the variable(s) and click on the corresponding arrow.
 
 </ul>
 <br>
-<center><img alt="Control Variable Selection" src="ctlvarcur.gif"></center>'
-![](https://github.com/rebel7580/img/blob/master/ctlvarcur.gif)
+  <img alt="HA_NBC_Config" src="https://github.com/rebel7580/img/blob/master//ctlvarcur.gif?raw=true"/>
 <br>
 <p>
 If only the current weather or only the forecast weather is being used,
@@ -779,7 +778,7 @@ See <a href="wxtriggers.html">Triggering Weather Fetches</a> for complete detail
 <a href="custom.html">Custom Objects and Websockets</a><br>
 <a href="netio.html">Weather Info for NetIO</a><br>
 <font color="#0000FF"><b>See Also:</b></font><br>
-<a href="index.html">Introduction to the Weather Plug-in</a><br>
+<a href="Introduction-to-the-Weather-Plug-in">Introduction to the Weather Plug-in</a><br>
 <a href="webwx.html">Web-Based Weather Data</a><br>
 <a href="disclaimer.html">Disclaimer</a><br>
 </body>
