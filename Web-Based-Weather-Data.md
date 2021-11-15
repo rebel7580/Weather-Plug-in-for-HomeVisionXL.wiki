@@ -76,13 +76,13 @@ Specific location types are enabled depending on what was selected in the <i>Dat
 Actions taken for each possible selection are show in <b>Table 1</b>.
 <br>
 <br>
+
+<div align="center">
 <center><b>
 Table 1 - Data Source/Station Selection
-</b></center>
-<div align="center">
- <table border="3" cellpadding="2" cellspacing="0">
+</b></center> 
+<table border="3" cellpadding="2" cellspacing="0">
   <tbody>
-
     <tr>
       <th></th>
       <th colspan="2">NWS/METAR<sup>1</sup></th>
@@ -95,7 +95,6 @@ Table 1 - Data Source/Station Selection
       <th>Current</th>
       <th>Forecast</th>
    </tr>
-
     <tr>
       <td>StationID</td>
       <td>Use StationID</td>
@@ -103,7 +102,6 @@ Table 1 - Data Source/Station Selection
       <td>Use station's Lat/Long<sup>2</sup></td>
       <td>Use station's Lat/Long<sup>2</sup></td>
     </tr>
-
     <tr>
       <td>ZipCode</td>
       <td>Use station closest to Lat/Long<sup>4</sup> of ZipCode<sup>3</sup></td>
@@ -111,7 +109,6 @@ Table 1 - Data Source/Station Selection
       <td>Lat/long of ZipCode<sup>3</sup></td>
       <td>Lat/long of ZipCode<sup>3</sup></td>
     </tr>
-
     <tr>
       <td>Lat/Long</td>
       <td>Use station closest to Lat/Long<sup>4</sup></td>
@@ -119,7 +116,6 @@ Table 1 - Data Source/Station Selection
       <td>Use Lat/Long</td>
       <td>Use Lat/Long</td>
     </tr>
-
     <tr>
       <td>HV User Location</td>
       <td>Use station closest to HV User Lat/Long<sup>4</sup></td>
@@ -127,7 +123,6 @@ Table 1 - Data Source/Station Selection
       <td>Use HV User Lat/Long</td>
       <td>Use HV User Lat/Long</td>
     </tr>
-
   </tbody>
  </table>
 </div>
@@ -265,7 +260,7 @@ each day having one "day" period and one "night" period.
 Day periods start at 06:00
 and night periods start at 18:00.
 OpenWeather has POP for up to 7 daily periods (no day/night).
-See <a href="controlvars.html">Using Weather Control Variables</a> for details of POP Control Variables.
+See <a href="Using-Weather-Control-Variables">Using Weather Control Variables</a> for details of POP Control Variables.
 <p>
 To store a POP value to the HomeVision Controller,
 in the <i>Forecast Settings</i> section set <i>Prop. of Precip.</i>
@@ -291,7 +286,7 @@ except for the stations list, if downloaded.
 </p>
 </ul>
 <br><font color="#0000FF"><b>Next:</b></font><br>
-<a href="controlvars.html">Using Weather Control Variables</a><br>
+<a href="Using-Weather-Control-Variables">Using Weather Control Variables</a><br>
 <a href="forecast.html">Forecast Examples</a><br>
 <a href="hvwxvars.html">HomeVision Controller Weather Variables</a><br>
 <a href="localwx.html">Local Weather Data Files</a><br>
@@ -301,7 +296,7 @@ except for the stations list, if downloaded.
 <a href="custom.html">Custom Objects and Websockets</a><br>
 <a href="netio.html">Weather Info for NetIO</a><br>
 <font color="#0000FF"><b>See Also:</b></font><br>
-<a href="index.html">Introduction to the Weather Plug-in</a><br>
+<a href="Introduction-to-the-Weather-Plug-in">Introduction to the Weather Plug-in</a><br>
 <a href="disclaimer.html">Disclaimer</a><br>
 </body>
 </html>
