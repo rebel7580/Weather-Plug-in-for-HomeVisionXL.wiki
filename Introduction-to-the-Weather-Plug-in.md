@@ -2,21 +2,12 @@
 <!-- $Revision: 1.13 $ -->
 <!-- $Date: 2021/10/05 02:07:51 $ -->
 <html>
-<head>
-  <title>Weather Plug-in - Introduction</title>
-  <link rel="next" href="webwx">
-</head>
-
-<body style="" lang="EN-US" link="blue" vlink="purple">
-
-<font color="#0000ff" size="12"><b>Introduction to the Weather Plug-in</b></font>
-<br>
-<br>
 <b>
 NOTE: In Verson 5.3 and later, OpenWeather.org has been substituted for Weatherbug.
 Any references to Weatherbug remaining in this help should be ignored.
 </b>
-<p>
+<br>
+<br>
 The Weather plug-in retrieves weather data from either
 the U.S. National Weather Service (XML or METAR formats)  
 or OpenWeather.org (JSON format).
