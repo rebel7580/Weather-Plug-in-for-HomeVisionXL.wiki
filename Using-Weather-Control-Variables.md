@@ -2,16 +2,11 @@
 <!-- $Revision: 1.14 $ -->
 <!-- $Date: 2021/10/31 19:32:47 $ -->
 <html>
-<head>
-  <title>Weather Plug-in - Using Weather Control Variables</title>
-  <link rel="prev" href="webwx">
-  <link rel="next" href="forecast">
-</head>
 
 <body style="" lang="EN-US" link="blue" vlink="purple">
-
+<center>
 <font color="#0000ff" size="12"><b>Using Weather Control Variables</b></font>
-
+</center>
 <p>
 The Weather plug-in can pass on to the
 Control plug-in, the web and MQTT the <i>current weather</i> info in <b>Table 2</b>, if available in the retrieved weather data.
