@@ -50,7 +50,7 @@ NetIO Server plug-in verion 3.2 is required for NetIO access to weather data.
 
 <br><font color="#0000FF"><b>Next:</b></font><br>
 <a href="webwx.html">Web-Based Weather Data</a><br>
-<a href="controlvars.html">Using Weather Control Variables</a><br>
+<a href="Using-Weather-Control-Variables">Using Weather Control Variables</a><br>
 <a href="forecast.html">Forecast Examples</a><br>
 <a href="hvwxvars.html">HomeVision Controller Weather Variables</a><br>
 <a href="localwx.html">Local Weather Data Files</a><br>
