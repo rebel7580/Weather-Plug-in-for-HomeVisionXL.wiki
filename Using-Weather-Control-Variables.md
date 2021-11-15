@@ -4,17 +4,16 @@
 <html>
 
 <body style="" lang="EN-US" link="blue" vlink="purple">
-<center>
-<font color="#0000ff" size="12"><b>Using Weather Control Variables</b></font>
-</center>
+
 <p>
 The Weather plug-in can pass on to the
 Control plug-in, the web and MQTT the <i>current weather</i> info in <b>Table 2</b>, if available in the retrieved weather data.
 <br>
-<center><b>
-Table 2 - Current Weather Control Variables
-</b></center>
 <div align="center">
+<b>
+Table 2 - Current Weather Control Variables
+</b>
+
  <table border="3" cellpadding="2" cellspacing="0">
   <tbody>
     <tr>
