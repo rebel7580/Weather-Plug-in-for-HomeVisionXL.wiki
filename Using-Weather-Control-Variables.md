@@ -773,6 +773,7 @@ See <a href="wxtriggers.html">Triggering Weather Fetches</a> for complete detail
 <font color="#0000FF"><b>See Also:</b></font><br>
 <a href="Introduction-to-the-Weather-Plug-in">Introduction to the Weather Plug-in</a><br>
 <a href="Web-Based-Weather-Data">Web-Based Weather Data</a><br>
+<a href="Weather-Info-for-NetIO">Weather Info for NetIO</a><br>
 <a href="Disclaimer">Disclaimer</a><br>
 </body>
 </html>
