@@ -51,6 +51,7 @@ NetIO Server plug-in verion 3.2 is required for NetIO access to weather data.
 <a href="Custom-Objects-and-Websockets">Custom Objects and Websockets</a><br>
 <br><font color="#0000FF"><b>See Also:</b></font><br>
 <a href="Introduction-to-the-Weather-Plug-in">Introduction to the Weather Plug-in</a><br>
+<a href="Weather-Info-for-NetIO">Weather Info for NetIO</a><br>
 <a href="disclaimer.html">Disclaimer</a><br>
 </body>
 </html>
