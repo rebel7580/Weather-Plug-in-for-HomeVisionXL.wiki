@@ -49,7 +49,7 @@ This serial command has no effect on the <i>Read Interval</i> timer.
 <dt><pre>weather: fetch enable|disable</pre></dt>
 <dd>
 Enable/disable fetching of weather info.
-(Sets/clears the <i>Fetch Enable</i> checkbox in the Configuration <a href="webwx.html"><i>Data Source</i></a> tab.)
+(Sets/clears the <i>Fetch Enable</i> checkbox in the Configuration <a href="Web-Based-Weather-Data"><i>Data Source</i></a> tab.)
 No weather can be fetched by any means when disabled
 </dd>
 
@@ -67,7 +67,7 @@ Restarts the Read Interval timer.
 <dt><pre>weather: speak never|always|serialonly</pre></dt>
 <dd>
 Controls  speaking of the weather.
-(Sets the <i>Never</i>, <i>Always</i>, or <i>Serial Cmd Only</i> radio button in the Configuration <a href="speechwx.html"><i>Speech</i></a> tab.)
+(Sets the <i>Never</i>, <i>Always</i>, or <i>Serial Cmd Only</i> radio button in the Configuration <a href="Speaking-Weather-Data"><i>Speech</i></a> tab.)
 </dd>
 
 <dt><pre>weather: speak now</pre></dt>
@@ -80,7 +80,7 @@ Speak the current weather.
 <dd>
 Enable/disable loading of the HomeVision Controller weather variables when the weather is fetched.
 (Sets/clears the <i>Enable Update</i> checkbox
-in the Configuration <a href="hvwxvars.html"><i>HV Vars</i></a> tab.)
+in the Configuration <a href="HomeVision-Controller-Weather-Variables"><i>HV Vars</i></a> tab.)
 </dd>
 
 <dt><pre>weather: station "<i>stationid</i>"</pre></dt>
@@ -201,7 +201,7 @@ If omitted, it is assumed to be ".png".
 If <i>icon</i> is not specified,
 the weather icon for the current weather is provided.
 <p>
-<i>Icon</i> should be one of the icon names in the Icon column of <a href="hvwxvars.html"><b>Table 5</b></a> or one of the forecast icons.
+<i>Icon</i> should be one of the icon names in the Icon column of <a href="HomeVision-Controller-Weather-Variables"><b>Table 5</b></a> or one of the forecast icons.
 <p>
 This method is slightly different from
 <pre>
