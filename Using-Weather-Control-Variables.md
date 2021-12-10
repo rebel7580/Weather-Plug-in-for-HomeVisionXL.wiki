@@ -330,10 +330,11 @@ Since zip codes may not even be available, it might be easier to just use FcLoc.
 Control plug-in, the web and MQTT the <i>forecast weather</i> info in <b>Table 3</b>, if available in the retrieved weather data.
 
 <br>
-<center><b>
-Table 3 - Forecast Control Variables
-</b></center>
 <div align="center">
+<b>
+Table 3 - Forecast Control Variables
+</b>
+
  <table border="3" cellpadding="2" cellspacing="0">
   <tbody>
     <tr>
