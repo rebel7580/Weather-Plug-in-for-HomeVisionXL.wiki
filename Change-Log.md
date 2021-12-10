@@ -35,7 +35,7 @@ The "Feels Like" temperature may differ from "Heat Index" or "Wind Chill" values
 <li>
 OpenWeather's numeric weather condition is stored in a new "WeatherId" item for Current weather and in the "short condition" (FcScxx) items for Forecast weather.
 <li>
-The weather condition text <i>strin</i> is stored in the "Weather" item for Current weather and in the "long condition" (FcLcxx) items for Forecast weather.
+The weather condition text <i>string</i> is stored in the "Weather" item for Current weather and in the "long condition" (FcLcxx) items for Forecast weather.
 <li>
 UV index for both Current and Forecasts.
 <li>
