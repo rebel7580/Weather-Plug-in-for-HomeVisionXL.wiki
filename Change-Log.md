@@ -1,3 +1,17 @@
+Revision : 1.59
+Date : 2021/12/10 17:19:23
+
+Description :
+- Add OpenWeather daily forecast items:
+  FcHumiditym, FcDewpointm,
+  FcWindMPHm, FcWindKPHm, FcWindKTSm,
+  FcWindm, FcWindDirm, FcWindDegreesm,
+  FcWindGustMPHm, FcWindGustKPHm, FcWindGustKTSm,
+  FcPressureInm, FcPressureMbm, FcPressureMmm.
+- Add OpenWeather current items:
+  WindMPH, WindKPH, WindKTS,
+  Wind, WindDir, WindDegrees,
+  WindGustMPH, WindGustKPH, WindGustKTS.
 ----------------------------
 Revision : 1.58
 Date : 2021/10/31 19:28:33
