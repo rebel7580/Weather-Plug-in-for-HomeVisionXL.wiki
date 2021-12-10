@@ -1,6 +1,6 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<!-- $Revision: 1.14 $ -->
-<!-- $Date: 2021/10/31 19:32:47 $ -->
+<!-- $Revision: 1.15 $ -->
+<!-- $Date: 2021/12/10 18:45:36 $ -->
 <html>
 
 <body style="" lang="EN-US" link="blue" vlink="purple">
@@ -97,7 +97,7 @@ Table 2 - Current Weather Control Variables
       <td>90</td>
     </tr>
     <tr>
-      <td>Wind</td>
+      <td>Wind<sup>8</sup></td>
       <td>Wind condition string</td>
       <td>From the South at 10 MPH Gusting to 23 MPH</td>
     </tr>
@@ -108,7 +108,7 @@ Table 2 - Current Weather Control Variables
     </tr>
     <tr>
       <td>WindDegrees</td>
-      <td>Wind direction degrees</td>
+      <td>Wind direction in degrees</td>
       <td>180</td>
     </tr>
     <tr>
@@ -126,8 +126,13 @@ Table 2 - Current Weather Control Variables
       <td>Wind speed in Knots</td>
       <td>16</td>
     </tr>
-<tr><td>WindBft</td><td>Wind speed in Beaufort scale</td><td>3</td></tr>
-<tr><td>WindGustMPH</td>
+    <tr>
+      <td>WindBft</td>
+      <td>Wind speed in Beaufort scale</td>
+      <td>3</td>
+    </tr>
+   <tr>
+      <td>WindGustMPH</td>
       <td>Wind gusts in MPH</td>
       <td>23</td>
     </tr>
@@ -311,9 +316,14 @@ a zip code has 5 spaces and "ZC" appended to it (to force it to be handled as a 
 A Control plug-in widget should then use the printf style and  %.5s as the spec.
 Since zip codes may not even be available, it might be easier to just use FcLoc.
 <br>
-<sup>6</sup> Temperatures are expressed according to the <i>Temp Scale</i> setting in Weather Configuration.
+<sup>6</sup> Temperatures are expressed according to the <i>Temp Scale</i> setting in the
+<i>General Settings</i> tab.
 <br>
-<sup>7</sup> Uses "Time Format" in "General Settings".
+<sup>7</sup> Time and Date are expressed according to the <i>Time Format</i> setting in the
+<i>General Settings</i> tab.
+<br>
+<sup>8</sup> Winds are expressed according to the <i>Wind Speed</i> setting in the
+<i>General Settings</i> tab.
 </p>
 <br>
 <p>The Weather plug-in can pass on to the
@@ -405,10 +415,80 @@ Table 3 - Forecast Control Variables
       <td>FcTempEve<i>m</i><sup>6,7</sup></td>
       <td>Evening temperature for day <i>m</i></td>
       <td>65</td>
-    </tr>   
+    </tr>
     <tr>
       <td>FcTempNite<i>m</i><sup>6,7</sup></td>
       <td>Nighttime temperature for day <i>m</i></td>
+      <td>50</td>
+    </tr>
+    <tr>
+      <td>FcHumidity<i>m</i><sup>7</sup></td>
+      <td>Humidity for day <i>m</i></td>
+      <td>50</td>
+    </tr>
+    <tr>
+      <td>FcWind<i>m</i><sup>7,10</sup></td>
+      <td>Wind condition string for day <i>m</i></td>
+      <td>From the South at 10 MPH Gusting to 23 MPH</td>
+    </tr>
+    <tr>
+      <td>FcWindDir<i>m</i><sup>7</sup></td>
+      <td>Wind direction string for day <i>m</i></td>
+      <td>From the South</td>
+    </tr>
+    <tr>
+      <td>FcWindDegrees<i>m</i><sup>7</sup></td>
+      <td>Wind direction in degrees for day <i>m</i></td>
+      <td>190</td>
+    </tr>
+    <tr>
+      <td>FcWindMPH<i>m</i><sup>7</sup></td>
+      <td>Wind in MPH for day <i>m</i></td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>FcWindKPH<i>m</i><sup>7</sup></td>
+      <td>Wind in KPH for day <i>m</i></td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>FcWindKTS<i>m</i><sup>7</sup></td>
+      <td>Wind in Knots for day <i>m</i></td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>FcWindGustMPH<i>m</i><sup>7</sup></td>
+      <td>Wind gusts in MPH for day <i>m</i></td>
+      <td>23</td>
+    </tr>
+    <tr>
+      <td>FcWindGustKPH<i>m</i><sup>7</sup></td>
+      <td>Wind gusts in KPH for day <i>m</i></td>
+      <td>37</td>
+    </tr>
+    <tr>
+      <td>FcWindGustKTS<i>m</i><sup>7</sup></td>
+      <td>Wind gusts in Knots for day <i>m</i></td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>FcPressureIn<i>m</i><sup>7</sup></td>
+      <td>Pressure in inches for day <i>m</i></td>
+      <td>29.92</td>
+    </tr>
+    <tr>
+      <td>FcPressureMb<i>m</i><sup>7</sup></td>
+      <td>Pressure in millibars for day <i>m</i></td>
+      <td>1013</td>
+    </tr>
+    <tr>
+      <td>FcPressureMm<i>m</i><sup>7</sup></td>
+      <td>Pressure in millimeters for day <i>m</i></td>
+      <td>760.0</td>
+    </tr>
+    <tr>
+      <td>FcDewpoint<i>m</i><sup>6,7</sup></td>
+      <td>Dewpoint for day <i>m</i></td>
       <td>50</td>
     </tr>
     <tr>
@@ -425,17 +505,17 @@ Table 3 - Forecast Control Variables
       <td>FcFLMorn<i>m</i><sup>6,7</sup></td>
       <td>Morning Feels Like temperature for day <i>m</i></td>
       <td>60</td>
-    </tr>  
+    </tr>
     <tr>
       <td>FcFLDay<i>m</i><sup>6,7</sup></td>
       <td>Daytime Feels Like temperature for day <i>m</i></td>
       <td>70</td>
-    </tr>   
+    </tr>
     <tr>
       <td>FcFLEve<i>m</i><sup>6,7</sup></td>
       <td>Evening Feels Like temperature for day <i>m</i></td>
       <td>65</td>
-    </tr>  
+    </tr>
     <tr>
       <td>FcFLNight<i>m</i><sup>6,7</sup></td>
       <td>Nighttime Feels Like temperature for day <i>m</i></td>
@@ -556,7 +636,11 @@ In either case, both long and short forecasts are affected by the <i>Line Length
 <sup>8</sup> Generated from highest/lowest of FcFLMorn, FcFLDay, FcFLEve and FcFLNight.
 Does not necessarily correspond to the same time period as FcHi, FcLo
 <br>
-<sup>9</sup> Uses "Time Format" in "General Settings".
+<sup>9</sup> Time and Date are expressed according to the <i>Time Format</i> setting in the
+<i>General Settings</i> tab.
+<br>
+<sup>10</sup> Winds are expressed according to the <i>Wind Speed</i> setting in the
+<i>General Settings</i> tab.
 </p>
 <p>
 <b>Configuring Variables</b>
