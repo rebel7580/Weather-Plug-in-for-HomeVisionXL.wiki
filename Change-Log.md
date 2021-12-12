@@ -1,5 +1,5 @@
-Revision : 1.59
-Date : 2021/12/10 17:19:23
+Revision : 1.60
+Date : 2021/12/10 22:50:44
 
 Description :
 - Add OpenWeather daily forecast items:
