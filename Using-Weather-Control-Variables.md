@@ -701,7 +701,7 @@ For example, to display the temperature in degrees
 Fahrenheit on a widget - add a new widget, select a style, and then
 setup the text tab on the label properties screen similar to this:</p>
 <br>
-<center><img alt="Text Properties Dialog" src="textproperties.gif"></center>
+<center><img alt="Text Properties Dialog" src="https://github.com/rebel7580/img/blob/master//textproperties.gif?raw=true"></center>
 <br>
 <p>The % will be replaced with the value of the
 <i>TempF</i>
@@ -734,7 +734,7 @@ See the "Control Plug-in - Pixane library" help page for more info on loading Pi
 </p>
 <p>A simple label for a weather icon can be set up like this:</p>
 <br>
-<center><img  alt="Weather Example" src="weatherproperties.gif"></center>
+<center><img  alt="Weather Example" src="https://github.com/rebel7580/img/blob/master//weatherproperties.gif?raw=true"></center>
 <br>
 <p>Similar icons can be set up for forecast weather using the <i>FcImg</i> variables.
 <p>A more complete example of how various weather variables
@@ -746,7 +746,7 @@ and a third one (like the above example)
 with just the weather icon image overlaid on the first one near the bottom.
 </p>
 <br>
-<center><img  alt="Weather Example" src="weatherexample.gif"></center>
+<center><img  alt="Weather Example" src="https://github.com/rebel7580/img/blob/master//weatherexample.gif"?raw=true></center>
 <p>
 <b>MQTT Setup</b>
 <p>
