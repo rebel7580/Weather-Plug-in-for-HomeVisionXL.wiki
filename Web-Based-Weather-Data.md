@@ -64,7 +64,7 @@ If <i>Source</i> is set to <i>File</i>, then the files for current and forecast 
 <br>
 <br>
 <br>
-<center><img  alt="Data Source Configure" src="wxconfigdsxmlweb.gif">.</center>
+<center><img  alt="Data Source Configure" src="https://github.com/rebel7580/img/blob/master//wxconfigdsxmlweb.gif?raw=true">.</center>
 <br>
 <br>
 <li>
@@ -157,7 +157,7 @@ if it is already known.
 Station IDs must be 4 or 5 alphanumeric characters in length.
 Most land-based station IDs are 4 characters.
 </p><br>
-<center><img  alt="Station Configure" src="wxconfigstation1.gif">.</center>
+<center><img  alt="Station Configure" src="https://github.com/rebel7580/img/blob/master//wxconfigstation1.gif?raw=true">.</center>
 <br>
 <p>
 Optionally, the plug-in can get a list of available
@@ -245,7 +245,7 @@ If "HV Pref" for Time Format or Temp Scale is chosen, the Weather plug-in uses
 the corresponding setting in HomeVisionXL's Preferences.
 </p>
 <br>
-<center><img  alt="General Configure" src="wxconfiggeneral.gif">.</center> <br>
+<center><img  alt="General Configure" src="https://github.com/rebel7580/img/blob/master//wxconfiggeneral.gif?raw=true">.</center> <br>
 <br>
 <li>
 In the <i>Forecast Settings</i> section, <i>Line Length</i> determines where to "wrap" long forecasts.
