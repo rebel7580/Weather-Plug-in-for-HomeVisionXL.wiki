@@ -2,6 +2,9 @@
 <!-- $Revision: 1.13 $ -->
 <!-- $Date: 2021/10/05 02:07:51 $ -->
 <html>
+
+# **These pages have been superseded by [Weather Documentation](https://rebel7580.github.io/Wx/Wx_index)**
+
 <b>
 NOTE: In Verson 5.3 and later, OpenWeather.org has been substituted for Weatherbug.
 Any references to Weatherbug remaining in this help should be ignored.
