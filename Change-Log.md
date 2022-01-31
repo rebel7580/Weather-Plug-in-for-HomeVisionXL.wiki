@@ -1,19 +1,26 @@
-Revision : 1.60
+## Revision : 1.61
+Date : 2022/1/30 18:59:8
+Description :
+- Add current weather item WeatherCond (replacing PressureRateMb),
+- Add forecast items FcWeatherCond<i>m</i>
+
+----------------------------
+## Revision : 1.60
 Date : 2021/12/10 22:50:44
 
 Description :
 - Add OpenWeather daily forecast items:
-  FcHumiditym, FcDewpointm,
-  FcWindMPHm, FcWindKPHm, FcWindKTSm,
-  FcWindm, FcWindDirm, FcWindDegreesm,
-  FcWindGustMPHm, FcWindGustKPHm, FcWindGustKTSm,
-  FcPressureInm, FcPressureMbm, FcPressureMmm.
+  FcHumidity<i>m</i>, FcDewpoint<i>m</i>,
+  FcWindMPH<i>m</i>, FcWindKPH<i>m</i>, FcWindKTS<i>m</i>,
+  FcWind<i>m</i>, FcWindDir<i>m</i>, FcWindDegrees<i>m</i>,
+  FcWindGustMPH<i>m</i>, FcWindGustKPH<i>m</i>, FcWindGustKT<i>m</i>,
+  FcPressureIn<i>m</i>, FcPressureMb<i>m</i>, FcPressureMm<i>m</i>.
 - Add OpenWeather current items:
   WindMPH, WindKPH, WindKTS,
   Wind, WindDir, WindDegrees,
   WindGustMPH, WindGustKPH, WindGustKTS.
 ----------------------------
-Revision : 1.58
+## Revision : 1.58
 Date : 2021/10/31 19:28:33
 
 
