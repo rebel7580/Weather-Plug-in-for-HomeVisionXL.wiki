@@ -1,4 +1,21 @@
+----------------------------
+## Revision : 1.64
+Date : 2024/4/30 1:43:12
+
+Description :
+
+Changes/New Features
+  - Updated OpenWeather API from 2.5 to 3.0. as the 2.5 API is deprecated as of 1 May 2024. This change REQUIRES a new subscription to OpenWeather. See the following link for details:
+ https://openweathermap.org/one-call-transfer#how
+ The OpenWeather API key remains the same as the one used with API 2.5.
+  - Added WeatherSum and FCWeatherSum*, newly available items from OpenWeather. These "Summary" items have "conversational" descriptions of weather conditions. E.g., "You can expect partly cloudy in the morning, with rain in the afternoon", whereas *Weather* might just say "Light Rain".
+
+Bug Fixes:
+- Fix TLS bug that caused failures of NWS Forecast connections
+- For MQTT and web outputs, only included *WeatherCond* and *WeatherSum* if Openweather is selected.
+----------------------------
 ## Revision : 1.61
+
 Date : 2022/1/30 18:59:8
 Description :
 - Add current weather item WeatherCond (replacing PressureRateMb),
@@ -22,7 +39,6 @@ Description :
 ----------------------------
 ## Revision : 1.58
 Date : 2021/10/31 19:28:33
-
 
 Weather Source Changes:
 <ul>
