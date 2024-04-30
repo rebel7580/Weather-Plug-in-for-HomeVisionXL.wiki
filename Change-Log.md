@@ -8,7 +8,7 @@ Changes/New Features
   - Updated OpenWeather API from 2.5 to 3.0. as the 2.5 API is deprecated as of 1 May 2024. This change REQUIRES a new subscription to OpenWeather. See the following link for details:
  https://openweathermap.org/one-call-transfer#how
  The OpenWeather API key remains the same as the one used with API 2.5.
-  - Added WeatherSum and FCWeatherSum*, newly available items from OpenWeather. These "Summary" items have "conversational" descriptions of weather conditions. E.g., "You can expect partly cloudy in the morning, with rain in the afternoon", whereas *Weather* might just say "Light Rain".
+  - Added WeatherSum and FcWeatherSum\*, newly available items from OpenWeather. These "Summary" items have "conversational" descriptions of weather conditions. E.g., "You can expect partly cloudy in the morning, with rain in the afternoon", whereas \*Weather\* might just say "Light Rain".
 
 Bug Fixes:
 - Fix TLS bug that caused failures of NWS Forecast connections
