@@ -12,7 +12,7 @@ Changes/New Features
 
 Bug Fixes:
 - Fix TLS bug that caused failures of NWS Forecast connections
-- For MQTT and web outputs, only included *WeatherCond* and *WeatherSum* if Openweather is selected.
+- For MQTT and web outputs, only included \*WeatherCond\* and \*WeatherSum\* if Openweather is selected.
 ----------------------------
 ## Revision : 1.61
 
